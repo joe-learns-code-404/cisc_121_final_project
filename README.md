@@ -1,6 +1,6 @@
-## cisc_121_final_project
+# cisc_121_final_project
 
-# Contributor: Jo W.C
+Contributor: Jo W.C
 
-# Click to watch the Demo
+## Click to watch the Demo
 demo link here
